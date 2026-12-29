@@ -1,0 +1,11 @@
+.contact-details {
+    text-align: center;
+    font-size: 1.25rem;
+    font-style: normal;
+}
+
+.contact-details a {
+    color: var(--color-green);
+    font-weight: 500;
+    text-underline-offset: 4px;
+}
