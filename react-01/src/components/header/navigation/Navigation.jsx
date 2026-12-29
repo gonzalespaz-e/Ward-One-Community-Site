@@ -1,14 +1,30 @@
+import { NavLink } from "react-router-dom";
 import "./Navigation.css";
 
-const Navigation = ({ isOpen }) => {
+const links = [
+    { to: "/", label: "Home" },
+    { to: "/photographs", label: "Photos" },
+    { to: "/events", label: "Events" },
+    { to: "/articles", label: "Articles" },
+    { to: "/contact", label: "Contact" },
+];
+
+const Navigation = ({ isOpen, onNavigate }) => {
     return (
-        <nav id="header-nav" className={isOpen ? "columns" : "columns hidden"}>
+        <nav id="header-nav" className={isOpen ? undefined : "hidden"}>
             <ul>
-                <li><a href="#" className="active">Home</a></li>
-                <li><a href="#">Photos</a></li>
-                <li><a href="#">Events</a></li>
-                <li><a href="#">Articles</a></li>
-                <li><a href="#">Contact</a></li>
+                {links.map((link) => (
+                    <li key={link.to}>
+                        <NavLink
+                            to={link.to}
+                            end={link.to === "/"}
+                            className={({ isActive }) => (isActive ? "active" : undefined)}
+                            onClick={onNavigate}
+                        >
+                            {link.label}
+                        </NavLink>
+                    </li>
+                ))}
             </ul>
         </nav>
     );
