@@ -40,7 +40,7 @@ const trips = [
     { _id: 1, year: 2024, place: "Orangeburg and Charleston, SC" },
     { _id: 2, year: 2016, place: "Myrtle Beach, SC" },
     { _id: 3, year: 2014, place: "Charleston, SC" },
-    { _id: 4, year: 2012, place: "Savannah, SC" },
+    { _id: 4, year: 2012, place: "Savannah, GA" },
 ];
 
 const Events = () => {
@@ -48,7 +48,7 @@ const Events = () => {
         <PageLayout
             title="Events"
             color="var(--banner-events)"
-            intro="The Ward One Community brings former residents, families, and supporters together through ghatherings that honor the neighbrhood's history and lasting connections."
+            intro="The Ward One Community brings former residents, families, and supporters together through gatherings that honor the neighborhood's history and lasting connections."
         >
             <section className="events-section">
                 <h2> 2027 Reunion Weekend</h2>
@@ -74,7 +74,7 @@ const Events = () => {
                 <p>"We are not done with the old Ward One... Gone, but not forgotten"</p>
                 <div className="parade-photos">
                     {paradePhotos.map((photo) => (
-                        <img key={photo.id} src={photo.img} alt="Ward One in the Martin Luther King, Jr. Parade" />
+                        <img key={photo._id} src={photo.img} alt="Ward One in the Martin Luther King, Jr. Parade" />
                     ))}
                 </div>
             </section>
