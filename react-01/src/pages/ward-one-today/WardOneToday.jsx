@@ -18,7 +18,7 @@ const photos = [
     { _id: 5, title: "Saxon Dedication", img: saxon2 },
     { _id: 6, title: "Saxon Dedication", img: saxon3 },
     { _id: 7, title: "Saxon Dedication", img: saxon4 },
-    { _id: 9, title: "Saxon Dedication", img: saxon5 }
+    { _id: 8, title: "Saxon Dedication", img: saxon5 }
 ];
 
 
@@ -32,7 +32,7 @@ const WardOneToday = () => {
             <div className="card-grid">
                 {photos.map((photo) => (
                     <PhotoCard
-                        key={photo.id}
+                        key={photo._id}
                         title={photo.title}
                         location={photo.location}
                         img={photo.img}

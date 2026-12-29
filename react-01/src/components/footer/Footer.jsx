@@ -6,7 +6,7 @@ const links = [
     { to: "/residents", label: "Residents" },
     { to: "/churches", label: "Churches" },
     { to: "/education", label: "Education" },
-    { to: "/ward-one-today", label: "Ward One Today" }
+    { to: "/ward-one-today", label: "Ward One Today" },
     { to: "/events", label: "Events" },
     { to: "/articles", label: "Articles" },
 ];
