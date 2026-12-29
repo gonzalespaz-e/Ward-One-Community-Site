@@ -1,0 +1,21 @@
+.event-card {
+    padding: 28px;
+    border-radius: var(--radius-image);
+    background: var(--color-navy);
+    color: var(--color-white);
+}
+
+
+.event-card h3 {
+    font-size: 1.6rem;
+    text-transform: uppercase;
+}
+
+.event-card p {
+    margin: 12px 0 0;
+}
+
+.event-card .event-date {
+    color: var(--color-yellow);
+    font-weight: 500;
+}
