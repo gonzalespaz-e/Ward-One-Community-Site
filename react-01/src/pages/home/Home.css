@@ -1,0 +1,66 @@
+#discover-section {
+    background: var(--color-purple);
+    color: var(--color-white);
+}
+
+.discover-inner {
+    display: grid;
+    align-items: center;
+    gap: clamp(28px, 5vw, 64px);
+}
+
+.discover-inner img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.discover-inner h1 {
+    font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+}
+
+.discover-inner p {
+    margin: 18px 0 28px;
+    max-width: 60ch;
+    line-height: 1.7;
+}
+
+#then-vs-today {
+    background: var(--color-dark-navy);
+    color: var(--color-white);
+}
+
+#then-vs-today h2 {
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+#then-vs-today .highlight {
+    padding: 4px 12px;
+    background: var(--color-green);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+}
+
+#reunion-section {
+    background: var(--color-yellow);
+    color: var(--color-near-black);
+    padding: clamp(56px, 7vw, 88px) 0;
+    text-align: center;
+}
+
+.reunion-inner p {
+    margin: 18px auto 32px;
+    max-width: 800px;
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 500;
+    line-height: 1.5;
+    text-transform: uppercase;
+    text-wrap: balance;
+}
+
+@media(min-width: 860px) {
+    .discover-inner {
+        grid-template-columns: 1fr 1fr;
+    }
+}
