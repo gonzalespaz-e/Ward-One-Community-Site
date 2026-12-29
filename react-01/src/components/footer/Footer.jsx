@@ -12,7 +12,7 @@ const links = [
 
 const Footer = () => {
     return (
-        <footer id="main-footer">
+        <footer className="main-footer">
             <div className="container footer-inner">
                 <div>
                     <p className="footer-name">Ward One</p>

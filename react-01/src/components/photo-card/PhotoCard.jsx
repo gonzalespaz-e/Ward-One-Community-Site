@@ -8,7 +8,7 @@ const PhotoCard = ({ title, location, img, alt }) => {
                 <h2>{title}</h2>
                 {location && <p>{location}</p>}
             </div>
-            <img src={img} alt={alt || title} loading="lazy" />
+            <img src={img} alt={alt || title} />
         </article>
     );
 };

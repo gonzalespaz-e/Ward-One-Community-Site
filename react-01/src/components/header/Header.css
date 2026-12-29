@@ -1,4 +1,4 @@
-#main-header {
+.main-header {
     position: sticky;
     top: 0;
     z-index: 10;
@@ -6,14 +6,14 @@
     color: var(--color-white);
 }
 
-.header-inner {
+.main-header .header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
     height: var(--header-height);
 }
 
-.site-name {
+.main-header .site-name {
     color: inherit;
     font-family: var(--font-display);
     font-size: clamp(2.1rem, 4vw, 2.7rem);
@@ -24,7 +24,7 @@
     white-space: nowrap;
 }
 
-#nav-toggle {
+.main-header .nav-toggle {
     width: 44px;
     height: 44px;
     margin-right: -10px;
@@ -35,7 +35,7 @@
     cursor: pointer;
 }
 
-#nav-toggle svg {
+.main-header .nav-toggle svg {
     display: block;
     fill: none;
     stroke: currentColor;
@@ -43,8 +43,12 @@
     stroke-linecap: round;
 }
 
+.main-header :focus-visible {
+    outline-color: var(--color-yellow);
+}
+
 @media(min-width: 760px) {
-    #nav-toggle {
+    .main-header .nav-toggle {
         display: none;
     }
 }

@@ -11,7 +11,7 @@ const links = [
 
 const Navigation = ({ isOpen, onNavigate }) => {
     return (
-        <nav id="header-nav" className={isOpen ? undefined : "hidden"}>
+        <nav className={isOpen ? "header-nav" : "header-nav hidden"}>
             <ul>
                 {links.map((link) => (
                     <li key={link.to}>

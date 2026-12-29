@@ -16,7 +16,7 @@ const photos = [
     { _id: 2, title: "Hurley Party", location: "Main Street", img: hurleyPartyMain, alt: "Hurley Party at Main Street" },
     { _id: 3, title: "Hurley Party", location: "Wayne Street", img: hurleyPartyWayne, alt: "Hurley Party at Wayne Street" },
     { _id: 4, title: "Mrs. Hurley-Manigault", location: "Main Street", img: hurleyManigault, alt: "Mrs. Hurley-Manigault at Main Street" },
-    { _id: 5, title: "Mrs. Hurley", img: mrsHurley },
+    { _id: 5, title: "Mrs. Hurley", location: "Main Street", img: mrsHurley, alt: "Mrs. Hurley at Main Street" },
     { _id: 6, title: "Shirley & Frank Jr", location: "SC Statehouse", img: shirleyFrank, alt: "Shirley & Frank Jr at SC Statehouse" },
     { _id: 7, title: "Wilhelmina Taylor", img: wilhelminaTaylor },
     { _id: 8, title: "Unidentified", img: unidentified, alt: "Unidentified Ward One photograph" },

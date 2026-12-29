@@ -1,15 +1,15 @@
-#hero {
+.slideshow {
     position: relative;
     background: var(--color-near-black);
     color: var(--color-off-white);
 }
 
-#slides {
+.slideshow .slides {
     position: relative;
     height: 68vw;
 }
 
-#slides img {
+.slideshow .slides img {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -19,12 +19,12 @@
     transition: opacity 0.5s ease, visibility 0.5s;
 }
 
-#slides .hidden {
+.slideshow .slides .hidden {
     opacity: 0;
     visibility: hidden;
 }
 
-#hero button {
+.slideshow button {
     display: grid;
     place-items: center;
     padding: 0;
@@ -33,7 +33,7 @@
     cursor: pointer;
 }
 
-#hero .hero-arrow {
+.slideshow .hero-arrow {
     position: absolute;
     bottom: 12px;
     width: 44px;
@@ -43,19 +43,19 @@
     transition: background-color 0.15s ease;
 }
 
-#hero .hero-arrow:hover {
+.slideshow .hero-arrow:hover {
     background: rgba(9, 9, 9, 0.85);
 }
 
-.hero-arrow-left {
+.slideshow .hero-arrow-left {
     left: 16px;
 }
 
-.hero-arrow-right {
+.slideshow .hero-arrow-right {
     right: 16px;
 }
 
-.hero-arrow svg {
+.slideshow .hero-arrow svg {
     width: 26px;
     fill: none;
     stroke: currentColor;
@@ -64,7 +64,7 @@
     stroke-linejoin: round;
 }
 
-.hero-caption-inner {
+.slideshow .hero-caption-inner {
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -72,7 +72,7 @@
     padding-bottom: 14px;
 }
 
-.hero-caption p {
+.slideshow .hero-caption p {
     margin: 0;
     max-width: 900px;
     font-size: clamp(1.05rem, 1.8vw, 1.4rem);
@@ -81,18 +81,18 @@
     text-transform: uppercase;
 }
 
-.hero-dots {
+.slideshow .hero-dots {
     display: flex;
     margin-left: -8px;
 }
 
-#hero .hero-dot {
+.slideshow .hero-dot {
     width: 28px;
     height: 44px;
     background: none;
 }
 
-.hero-dot::before {
+.slideshow .hero-dot::before {
     content: "";
     width: 12px;
     height: 12px;
@@ -100,24 +100,28 @@
     border-radius: 50%;
 }
 
-.hero-dot[aria-current]::before {
+.slideshow .hero-dot[aria-current]::before {
     background: var(--color-yellow);
     border-color: var(--color-yellow);
 }
 
 /* The height follows the width so the caption stays clear of faces. */
+.slideshow :focus-visible {
+    outline-color: var(--color-yellow);
+}
+
 @media(min-width: 760px) {
-    #slides {
+    .slideshow .slides {
         height: clamp(560px, 47vw, 860px);
     }
 
-    #hero .hero-arrow {
+    .slideshow .hero-arrow {
         top: 50%;
         bottom: auto;
         margin-top: -22px;
     }
 
-    .hero-caption {
+    .slideshow .hero-caption {
         position: absolute;
         left: 0;
         right: 0;
@@ -125,7 +129,7 @@
         background: rgba(9, 9, 9, 0.72);
     }
 
-    .hero-caption-inner {
+    .slideshow .hero-caption-inner {
         flex-direction: row;
         align-items: center;
         justify-content: space-between;

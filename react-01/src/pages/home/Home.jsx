@@ -31,7 +31,7 @@ const Home = () => {
                 caption="Learn about the rich history of the community, view old photographs, catch up with the organization and get involved in all of our events"
             />
 
-            <section id="discover-section" className="section">
+            <section className="discover-section section">
                 <div className="container discover-inner">
                     <img src={greenStreet} alt="Green Street and Assembly" />
                     <div>
@@ -44,7 +44,7 @@ const Home = () => {
                 </div>
             </section>
 
-            <section id="then-vs-today" className="section">
+            <section className="then-vs-today section">
                 <div className="container">
                     <h2><span className="highlight">Read about the community</span><br />Then vs Today</h2>
                     <div className="card-grid">
@@ -55,7 +55,7 @@ const Home = () => {
                 </div>
             </section>
 
-            <section id="reunion-section">
+            <section className="reunion-section">
                 <div className="container reunion-inner">
                     <h2>Reunion Organization</h2>
                     <p>Read about our ongoing efforts to organize reunions among former community members,

@@ -79,16 +79,6 @@ h2 {
     outline-offset: 3px;
 }
 
-/* Green disappears on dark backgrounds, so those use gold. */
-#main-header :focus-visible,
-#hero :focus-visible,
-#main-footer :focus-visible,
-.page-banner :focus-visible,
-#discover-section :focus-visible,
-#then-vs-today :focus-visible {
-    outline-color: var(--color-yellow);
-}
-
 /* Full-height page so the footer stays at the bottom on short pages. */
 #content {
     display: flex;

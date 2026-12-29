@@ -12,8 +12,8 @@ const Slideshow = ({ slides, caption }) => {
     const prev = () => setCurrent((current - 1 + slides.length) % slides.length);
 
     return (
-        <section id="hero">
-            <div id="slides">
+        <section className="slideshow">
+            <div className="slides">
                 {slides.map((slide, index) => (
                     <img
                         key={slide.src}

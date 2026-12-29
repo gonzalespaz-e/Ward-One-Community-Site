@@ -7,14 +7,13 @@ const Header = () => {
     const [navOpen, setNavOpen] = useState(false);
 
     return (
-        <header id="main-header">
+        <header className="main-header">
             <div className="container header-inner">
                 <Link to="/" className="site-name" onClick={() => setNavOpen(false)}>Ward One</Link>
                 <button
-                    id="nav-toggle"
+                    className="nav-toggle"
                     aria-label="Menu"
                     aria-expanded={navOpen}
-                    aria-controls="header-nav"
                     onClick={() => setNavOpen(!navOpen)}
                 >
                     <svg viewBox="0 0 24 24" aria-hidden="true">

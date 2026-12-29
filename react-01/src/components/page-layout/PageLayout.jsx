@@ -13,7 +13,7 @@ import "./PageLayout.css";
  */
 const PageLayout = ({ title, intro, color, parent, children }) => {
     return (
-        <>
+        <div className="page-layout">
             <section className="page-banner" style={{ background: color }}>
                 <div className="container">
                     {parent && <Link to={parent.to} className="page-parent">&larr; {parent.label}</Link>}
@@ -24,7 +24,7 @@ const PageLayout = ({ title, intro, color, parent, children }) => {
             <div className="container section">
                 {children || <p className="page-empty">Coming soon</p>}
             </div>
-        </>
+        </div>
     );
 };
 

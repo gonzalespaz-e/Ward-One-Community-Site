@@ -11,6 +11,14 @@ import newSamaritan from "../../assets/photos-imgs/church-images/image6.png";
 import stJames from "../../assets/photos-imgs/church-images/image7.png";
 import greaterStLuke from "../../assets/photos-imgs/church-images/image8.png";
 import churchMembers from "../../assets/photos-imgs/church-images/image9.png";
+import unionChurch from "../../assets/photos-imgs/church-images/union-church.jpg";
+import unionDeaconesses from "../../assets/photos-imgs/church-images/union-deaconesses.jpg";
+import unionTrustees from "../../assets/photos-imgs/church-images/union-trustees.jpg";
+import unionSundaySchool from "../../assets/photos-imgs/church-images/union-sunday-school.jpg";
+import unionMissionary from "../../assets/photos-imgs/church-images/union-missionary.jpg";
+import unionUshers from "../../assets/photos-imgs/church-images/union-ushers.jpg";
+import unionToday from "../../assets/photos-imgs/church-images/union-today.jpg";
+
 
 const photos = [
     { _id: 1, title: "Antioch Baptist", img: antioch, alt: "Antioch Baptist Church" },
@@ -21,7 +29,14 @@ const photos = [
     { _id: 6, title: "New Samaritan Baptist", img: newSamaritan, alt: "New Samaritan Baptist Church" },
     { _id: 7, title: "St. James A.M.E.", img: stJames, alt: "St. James A.M.E. Church" },
     { _id: 8, title: "Greater St. Luke Baptist", img: greaterStLuke, alt: "The Greater St. Luke Baptist Church" },
-    { _id: 9, title: "Church Members", img: churchMembers, alt: "Church members and officers" },
+    { _id: 9, title: "Union Baptist", img: unionChurch, alt: "Union Baptist Church" },
+    { _id: 10, title: "Union Baptist Church oFficers, 1956", img: churchMembers },
+    { _id: 11, title: "Union Baptist Deaconesses", img: unionDeaconesses },
+    { _id: 12, title: "Union Baptist Trustees", img: unionTrustees },
+    { _id: 13, title: "Union Baptist Sunday School Workers", img: unionSundaySchool },
+    { _id: 14, title: "Union Baptist Missionary Society", img: unionMissionary },
+    { _id: 15, title: "Union Baptist Usher Board", img: unionUshers },
+    { _id: 16, title: "Union Baptist Today", img: unionToday }
 ];
 
 const Churches = () => {
