@@ -22,6 +22,7 @@
     --banner-residents: #8a4b32;
     --banner-churches: #453163;
     --banner-education: #2e5339;
+    --banner-today: #670c0c;
 
     --font-display: 'Oswald', 'Franklin Gothic Medium', 'Arial Narrow', sans-serif;
     --font-body: 'Jost', 'Avenir Next', 'Segoe UI', sans-serif;
@@ -148,6 +149,7 @@ main {
 }
 
 @media(prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {

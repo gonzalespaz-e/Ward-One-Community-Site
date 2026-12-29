@@ -32,6 +32,7 @@ const Education = () => {
                     <PhotoCard
                         key={photo._id}
                         title={photo.title}
+                        location={photo.location}
                         img={photo.img}
                         alt={photo.alt}
                     />

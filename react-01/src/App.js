@@ -10,6 +10,7 @@ import Contact from "./pages/contact/Contact";
 import Churches from "./pages/churches/Churches";
 import Education from "./pages/education/Education";
 import Residents from "./pages/residents/Residents";
+import WardOneToday from "./pages/ward-one-today/WardOneToday";
 
 function App() {
   const { pathname } = useLocation();
@@ -32,6 +33,7 @@ function App() {
           <Route path="/churches" element={<Churches />} />
           <Route path="/education" element={<Education />} />
           <Route path="/residents" element={<Residents />} />
+          <Route path="/ward-one-today" element={<WardOneToday />} />
         </Routes>
       </main>
       <Footer />
