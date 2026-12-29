@@ -1,13 +1,23 @@
 {
   "files": {
-    "main.css": "/Ward-One-Community-Site/static/css/main.b71b9e6a.css",
-    "main.js": "/Ward-One-Community-Site/static/js/main.755cfeea.js",
+    "main.css": "/Ward-One-Community-Site/static/css/main.6d39addb.css",
+    "main.js": "/Ward-One-Community-Site/static/js/main.3896493a.js",
+    "static/media/churches.png": "/Ward-One-Community-Site/static/media/churches.d1993254a930059427ea.png",
+    "static/media/ward-one-houses.png": "/Ward-One-Community-Site/static/media/ward-one-houses.ead9fdf9c2a296ba3b81.png",
+    "static/media/3_0.jpg": "/Ward-One-Community-Site/static/media/3_0.d14509fccfd28f559686.jpg",
+    "static/media/Green Street and Assembly.png": "/Ward-One-Community-Site/static/media/Green Street and Assembly.a2cf4e75f7edfb86d486.png",
+    "static/media/image copy.png": "/Ward-One-Community-Site/static/media/image copy.6f9fc94ccc9f14cf3757.png",
+    "static/media/image.png": "/Ward-One-Community-Site/static/media/image.19088f65eb446a02379b.png",
+    "static/media/image copy 2.png": "/Ward-One-Community-Site/static/media/image copy 2.42f5bd22aedf62a916ac.png",
+    "static/media/BTWHS.png": "/Ward-One-Community-Site/static/media/BTWHS.584cb77554ec3c42634f.png",
+    "static/media/img2.png": "/Ward-One-Community-Site/static/media/img2.02f32beec309181d4461.png",
+    "static/media/img1.jpg": "/Ward-One-Community-Site/static/media/img1.5a73d6df892b1bb28b1a.jpg",
     "index.html": "/Ward-One-Community-Site/index.html",
-    "main.b71b9e6a.css.map": "/Ward-One-Community-Site/static/css/main.b71b9e6a.css.map",
-    "main.755cfeea.js.map": "/Ward-One-Community-Site/static/js/main.755cfeea.js.map"
+    "main.6d39addb.css.map": "/Ward-One-Community-Site/static/css/main.6d39addb.css.map",
+    "main.3896493a.js.map": "/Ward-One-Community-Site/static/js/main.3896493a.js.map"
   },
   "entrypoints": [
-    "static/css/main.b71b9e6a.css",
-    "static/js/main.755cfeea.js"
+    "static/css/main.6d39addb.css",
+    "static/js/main.3896493a.js"
   ]
 }
